@@ -28,7 +28,7 @@ A small language model I fine-tuned to turn everyday questions in Arabic into SQ
 Ask it about your data and it answers with a table, a chart or a forecast, and hides personal data in the answer. It solved 75% of a set of tasks it had never seen, using a general 7B model to write the SQL.
 </td></tr>
 <tr><td><img src="assets/roomgen3d.svg" width="150" alt=""></td><td>
-<h3><a href="https://github.com/Ali-develober/RoomGen3D">RoomGen3D</a></h3>
+<h3><a href="https://github.com/Ali-Altaweel/RoomGen3D">RoomGen3D</a></h3>
 Describe a room in words and get design images, a 3D room and a measured floor plan. A university project by a team of six that I led.
 </td></tr>
 <tr><td><img src="assets/talentlens.svg" width="150" alt=""></td><td>
@@ -45,4 +45,4 @@ Our graduation project: a hiring platform that shows the evidence behind every s
 
 ## Contact
 
-I'm open to full-time roles in AI and data. [AliAltaweel.Ai@gmail.com](mailto:AliAltaweel.Ai@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ali-altaweel-ai/)
+I'm open to full-time roles in AI and data. [Portfolio](https://ali-altaweel.github.io/) · [AliAltaweel.Ai@gmail.com](mailto:AliAltaweel.Ai@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ali-altaweel-ai/)
