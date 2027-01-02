@@ -12,19 +12,19 @@ It started in my co-op at the Ministry of Media. I was reviewing hundreds of fil
 Reads a document, compares it with a national framework and shows what is covered and what is missing. I proposed it during my co-op and built it myself. The documents are sensitive, so the code stays private.
 </td></tr>
 <tr><td><img src="assets/tams.svg" width="150" alt=""></td><td>
-<h3>Tams</h3>
+<h3><a href="https://github.com/Ali-Altaweel/Tams">Tams</a></h3>
 Finds personal data in PDF, Word and text files, and hides it after you review it. Made for Arabic documents, with more than 1,000 tests. Detection has only been measured on synthetic data so far.
 </td></tr>
 <tr><td><img src="assets/dash.svg" width="150" alt=""></td><td>
-<h3>Dash</h3>
+<h3><a href="https://github.com/Ali-Altaweel/Dash">Dash</a></h3>
 Turns a spreadsheet or database into an interactive dashboard, with forecasts. If the data isn't good enough to forecast, it refuses and tells you why.
 </td></tr>
 <tr><td><img src="assets/faseeh.svg" width="150" alt=""></td><td>
-<h3>Faseeh</h3>
+<h3><a href="https://github.com/Ali-Altaweel/Faseeh">Faseeh</a></h3>
 A small language model I fine-tuned to turn everyday questions in Arabic into SQL. Training took it from 61% to 69%. A larger 7B model still scores higher, 78% with examples. Faseeh is the small, fast option.
 </td></tr>
 <tr><td><img src="assets/daleel.svg" width="150" alt=""></td><td>
-<h3>Daleel</h3>
+<h3><a href="https://github.com/Ali-Altaweel/Daleel">Daleel</a></h3>
 Ask it about your data and it answers with a table, a chart or a forecast, and hides personal data in the answer. It solved 75% of a set of tasks it had never seen, using a general 7B model to write the SQL.
 </td></tr>
 <tr><td><img src="assets/roomgen3d.svg" width="150" alt=""></td><td>
